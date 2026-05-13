@@ -1,0 +1,5 @@
+tenant: client_c
+name: "HVAC Parts"
+erp: mincron
+product_catalog_size: 30000
+prompt_pack: hvac_parts_extraction_v1

@@ -1,0 +1,8 @@
+tenant: client_a
+name: "Electrical Distributor"
+erp: infor
+product_catalog_size: 50000
+prompt_pack: electrical_parts_extraction_v3
+retry_policy:
+  max_attempts: 3
+  backoff: exponential

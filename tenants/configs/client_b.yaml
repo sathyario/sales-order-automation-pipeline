@@ -1,0 +1,5 @@
+tenant: client_b
+name: "Industrial Supplier"
+erp: eclipse
+product_catalog_size: 120000
+prompt_pack: industrial_parts_extraction_v2
